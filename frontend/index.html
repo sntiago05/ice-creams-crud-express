@@ -1,0 +1,252 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="flex flex-col min-h-screen justify-center items-center gap-6">
+    <header>
+      <div class="flex flex-wrap">
+        <section class="relative mx-auto">
+          <nav class="flex justify-between bg-gray-900 text-white w-screen">
+            <div
+              class="px-5 xl:px-12 py-6 flex w-full items-center justify-between"
+            >
+              <a class="text-3xl font-bold font-heading" href="#">
+                Logo Here.
+              </a>
+              <a class="flex items-center hover:text-gray-200" href="#">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  class="h-6 w-6"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"
+                  />
+                </svg>
+                <span class="flex absolute -mt-5 ml-4">
+                  <span
+                    class="animate-ping absolute inline-flex h-3 w-3 rounded-full bg-pink-400 opacity-75"
+                  ></span>
+                  <span
+                    class="relative inline-flex rounded-full h-3 w-3 bg-pink-500"
+                  >
+                  </span>
+                </span>
+              </a>
+            </div>
+          </nav>
+        </section>
+      </div>
+    </header>
+    <main class="grid gridcols-1 md:grid-cols-3">
+      <section
+        class="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96"
+      >
+        <figure
+          class="relative mx-4 mt-4 overflow-hidden text-gray-700 bg-white bg-clip-border rounded-xl h-96"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1629367494173-c78a56567877?ixlib=rb-4.0.3&amp;ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&amp;auto=format&amp;fit=crop&amp;w=927&amp;q=80"
+            alt="card-image"
+            class="object-cover w-full h-full"
+          />
+        </figure>
+        <article class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              Apple AirPods
+            </p>
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              $95.00
+            </p>
+          </div>
+          <p
+            class="block font-sans text-sm antialiased font-normal leading-normal text-gray-700 opacity-75"
+          >
+            With plenty of talk and listen time, voice-activated Siri access,
+            and an available wireless charging case.
+          </p>
+        </article>
+
+        <button
+          class="align-middle py-6 select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-blue-gray-900/10 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+          type="button"
+        >
+          Add to Cart
+        </button>
+      </section>
+      <section
+        class="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96"
+      >
+        <figure
+          class="relative mx-4 mt-4 overflow-hidden text-gray-700 bg-white bg-clip-border rounded-xl h-96"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1629367494173-c78a56567877?ixlib=rb-4.0.3&amp;ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&amp;auto=format&amp;fit=crop&amp;w=927&amp;q=80"
+            alt="card-image"
+            class="object-cover w-full h-full"
+          />
+        </figure>
+        <article class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              Apple AirPods
+            </p>
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              $95.00
+            </p>
+          </div>
+          <p
+            class="block font-sans text-sm antialiased font-normal leading-normal text-gray-700 opacity-75"
+          >
+            With plenty of talk and listen time, voice-activated Siri access,
+            and an available wireless charging case.
+          </p>
+        </article>
+
+        <button
+          class="align-middle py-6 select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-blue-gray-900/10 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+          type="button"
+        >
+          Add to Cart
+        </button>
+      </section>
+      <section
+        class="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96"
+      >
+        <figure
+          class="relative mx-4 mt-4 overflow-hidden text-gray-700 bg-white bg-clip-border rounded-xl h-96"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1629367494173-c78a56567877?ixlib=rb-4.0.3&amp;ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&amp;auto=format&amp;fit=crop&amp;w=927&amp;q=80"
+            alt="card-image"
+            class="object-cover w-full h-full"
+          />
+        </figure>
+        <article class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              Apple AirPods
+            </p>
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              $95.00
+            </p>
+          </div>
+          <p
+            class="block font-sans text-sm antialiased font-normal leading-normal text-gray-700 opacity-75"
+          >
+            With plenty of talk and listen time, voice-activated Siri access,
+            and an available wireless charging case.
+          </p>
+        </article>
+
+        <button
+          class="align-middle py-6 select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-blue-gray-900/10 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+          type="button"
+        >
+          Add to Cart
+        </button>
+      </section>
+      <section
+        class="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96"
+      >
+        <figure
+          class="relative mx-4 mt-4 overflow-hidden text-gray-700 bg-white bg-clip-border rounded-xl h-96"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1629367494173-c78a56567877?ixlib=rb-4.0.3&amp;ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&amp;auto=format&amp;fit=crop&amp;w=927&amp;q=80"
+            alt="card-image"
+            class="object-cover w-full h-full"
+          />
+        </figure>
+        <article class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              Apple AirPods
+            </p>
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              $95.00
+            </p>
+          </div>
+          <p
+            class="block font-sans text-sm antialiased font-normal leading-normal text-gray-700 opacity-75"
+          >
+            With plenty of talk and listen time, voice-activated Siri access,
+            and an available wireless charging case.
+          </p>
+        </article>
+
+        <button
+          class="align-middle py-6 select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-blue-gray-900/10 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+          type="button"
+        >
+          Add to Cart
+        </button>
+      </section>
+      <section
+        class="relative flex flex-col text-gray-700 bg-white shadow-md bg-clip-border rounded-xl w-96"
+      >
+        <figure
+          class="relative mx-4 mt-4 overflow-hidden text-gray-700 bg-white bg-clip-border rounded-xl h-96"
+        >
+          <img
+            src="https://images.unsplash.com/photo-1629367494173-c78a56567877?ixlib=rb-4.0.3&amp;ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&amp;auto=format&amp;fit=crop&amp;w=927&amp;q=80"
+            alt="card-image"
+            class="object-cover w-full h-full"
+          />
+        </figure>
+        <article class="p-6">
+          <div class="flex items-center justify-between mb-2">
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              Apple AirPods
+            </p>
+            <p
+              class="block font-sans text-base antialiased font-medium leading-relaxed text-blue-gray-900"
+            >
+              $95.00
+            </p>
+          </div>
+          <p
+            class="block font-sans text-sm antialiased font-normal leading-normal text-gray-700 opacity-75"
+          >
+            With plenty of talk and listen time, voice-activated Siri access,
+            and an available wireless charging case.
+          </p>
+        </article>
+
+        <button
+          class="align-middle py-6 select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block w-full bg-blue-gray-900/10 text-blue-gray-900 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100"
+          type="button"
+        >
+          Add to Cart
+        </button>
+      </section>
+    </main>
+  </body>
+</html>

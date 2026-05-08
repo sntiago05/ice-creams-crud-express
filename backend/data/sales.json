@@ -1,0 +1,19 @@
+[
+    {
+        "date": "2026-05-07",
+        "products": [
+            {
+                "iceCreamId": 1,
+                "quantity": 2,
+                "subtotal": 11.98
+            },
+            {
+                "iceCreamId": 3,
+                "quantity": 1,
+                "subtotal": 6.49
+            }
+        ],
+        "total": 18.47,
+        "id": 1
+    }
+]

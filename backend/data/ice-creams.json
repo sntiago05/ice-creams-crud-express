@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Chocolate Dream",
+    "brand": "Frosty Delight",
+    "price": 5.99,
+    "image": "https://images.unsplash.com/photo-1563805042-7684c019e1cb",
+    "description": "Rich chocolate ice cream with a creamy and irresistible flavor."
+  },
+  {
+    "id": 2,
+    "name": "Vanilla Bliss",
+    "brand": "Creamy World",
+    "price": 4.99,
+    "image": "https://images.unsplash.com/photo-1570197788417-0e82375c9371",
+    "description": "Smooth vanilla ice cream made with premium natural ingredients."
+  },
+  {
+    "id": 3,
+    "name": "Strawberry Heaven",
+    "brand": "Sweet Scoops",
+    "price": 6.49,
+    "image": "https://images.unsplash.com/photo-1580915411954-282cb1b0d780",
+    "description": "Fresh strawberry flavor blended into a creamy frozen dessert."
+  },
+  {
+    "id": 4,
+    "name": "Mint Choco Blast",
+    "brand": "Cool Bites",
+    "price": 5.49,
+    "image": "https://images.unsplash.com/photo-1516559828984-fb3b99548b21",
+    "description": "Refreshing mint ice cream loaded with crunchy chocolate chips."
+  },
+  {
+    "id": 5,
+    "name": "Caramel Crunch",
+    "brand": "Golden Cone",
+    "price": 6.99,
+    "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f",
+    "description": "Creamy caramel ice cream topped with crispy caramel pieces."
+  }
+]
