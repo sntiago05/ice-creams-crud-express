@@ -38,5 +38,85 @@
     "price": 6.99,
     "image": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f",
     "description": "Creamy caramel ice cream topped with crispy caramel pieces."
+  },
+  {
+    "id": 6,
+    "name": "Cookies Madness",
+    "brand": "Frozen Joy",
+    "price": 7.49,
+    "image": "https://images.unsplash.com/photo-1567206563064-6f60f40a2b57",
+    "description": "Vanilla ice cream mixed with crunchy chocolate cookies."
+  },
+  {
+    "id": 7,
+    "name": "Mango Paradise",
+    "brand": "Tropical Scoops",
+    "price": 5.79,
+    "image": "https://images.unsplash.com/photo-1629385701021-fcd568a7434f",
+    "description": "Sweet mango ice cream with a refreshing tropical flavor."
+  },
+  {
+    "id": 8,
+    "name": "Blueberry Delight",
+    "brand": "Berry Cream",
+    "price": 6.29,
+    "image": "https://images.unsplash.com/photo-1579954115545-a95591f28bfc",
+    "description": "Creamy blueberry ice cream made with real berry chunks."
+  },
+  {
+    "id": 9,
+    "name": "Coffee Rush",
+    "brand": "Ice Bean",
+    "price": 6.89,
+    "image": "https://images.unsplash.com/photo-1514849302-984523450cf4",
+    "description": "Strong coffee-flavored ice cream for espresso lovers."
+  },
+  {
+    "id": 10,
+    "name": "Pistachio Cream",
+    "brand": "Nutty Bliss",
+    "price": 7.19,
+    "image": "https://images.unsplash.com/photo-1551024506-0bccd828d307",
+    "description": "Smooth pistachio ice cream with roasted nut pieces."
+  },
+  {
+    "id": 11,
+    "name": "Banana Split",
+    "brand": "Classic Treats",
+    "price": 5.59,
+    "image": "https://images.unsplash.com/photo-1561845730-208ad5910553",
+    "description": "Banana-flavored ice cream inspired by the classic dessert."
+  },
+  {
+    "id": 12,
+    "name": "Cherry Explosion",
+    "brand": "Sweet Scoops",
+    "price": 6.59,
+    "image": "https://images.unsplash.com/photo-1488900128323-21503983a07e",
+    "description": "Cherry ice cream packed with juicy cherry bites."
+  },
+  {
+    "id": 13,
+    "name": "Peanut Butter Swirl",
+    "brand": "Cream Masters",
+    "price": 7.29,
+    "image": "https://images.unsplash.com/photo-1519864600265-abb23847ef2c",
+    "description": "Creamy peanut butter swirls blended into rich ice cream."
+  },
+  {
+    "id": 14,
+    "name": "Lemon Fresh",
+    "brand": "Cool Delight",
+    "price": 5.19,
+    "image": "https://images.unsplash.com/photo-1464306076886-da185f6a9d05",
+    "description": "Refreshing lemon ice cream with a citrusy twist."
+  },
+  {
+    "id": 15,
+    "name": "Coconut Fantasy",
+    "brand": "Island Cream",
+    "price": 6.79,
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+    "description": "Tropical coconut ice cream with creamy texture and flavor."
   }
 ]
